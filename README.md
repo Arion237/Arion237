@@ -1,4 +1,4 @@
-# 👋 E aí, eu sou [Seu Nome]
+# 👋 E aí, eu sou Arion Almeida
 
 Vendedor raiz que virou entusiasta de tecnologia 🚀  
 Apaixonado por **programação**, **análise de dados** e **cyber security**.
