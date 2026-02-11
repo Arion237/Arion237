@@ -44,5 +44,6 @@ O foco do projeto é modernizar processos, melhorar o atendimento e usar tecnolo
 
 ## 📫 Onde me encontrar
 
-- GitHub: `@seuusuario`
-- LinkedIn: *em breve*
+- GitHub: `@Arion237`
+- **Conecte-se comigo no [LinkedIn](https://www.linkedin.com/in/arion-almeida-1b1644383/)** 🚀
+
